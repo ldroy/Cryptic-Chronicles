@@ -16,7 +16,6 @@ docs/          Supporting project documentation
 run_analysis.R Analysis entry point
 ```
 
-Run `Rscript run_analysis.R` from the repository root to use the analysis
-entry point. Keep paths relative to the project root and use lower snake case
+Keep paths relative to the project root and use lower snake case
 for new file names. Do not commit restricted data or large generated model
 outputs.
