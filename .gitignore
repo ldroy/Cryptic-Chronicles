@@ -1,0 +1,21 @@
+# R and RStudio
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# Editors
+.vscode/
+
+# Temporary and backup files
+*.tmp
+*.temp
+*.swp
+*~
+
+# Restricted datasets
+data/restricted/
+
+# Large generated model outputs
+outputs/models/*
+!outputs/models/.gitkeep
